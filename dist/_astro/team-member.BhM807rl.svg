@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <!-- theme.css ember-corner preset on surface-brand (ink-950): a clay-400 glow at 55% in the bottom-left corner over a 110deg sweep into olive-800. -->
+  <defs>
+    <linearGradient id="sweep" gradientUnits="userSpaceOnUse" x1="-61.6" y1="168.4" x2="661.6" y2="431.6">
+      <stop offset=".4" stop-color="#383d1e" stop-opacity="0"/>
+      <stop offset="1" stop-color="#383d1e"/>
+    </linearGradient>
+    <radialGradient id="glow" gradientUnits="userSpaceOnUse" cx="0" cy="600" r="848.5">
+      <stop offset="0" stop-color="#d98a5c" stop-opacity=".55"/>
+      <stop offset=".45" stop-color="#d98a5c" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="600" height="600" fill="#0d0e0a"/>
+  <rect width="600" height="600" fill="url(#sweep)"/>
+  <rect width="600" height="600" fill="url(#glow)"/>
+  <circle cx="300" cy="230" r="90" fill="#fff" opacity=".85"/>
+  <path d="M130 600a170 170 0 0 1 340 0Z" fill="#fff" opacity=".85"/>
+</svg>

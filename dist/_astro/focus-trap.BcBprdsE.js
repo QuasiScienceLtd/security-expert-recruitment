@@ -1,0 +1,1 @@
+function e(e,t,n){if(e.length===0)return;let r=t===null?-1:e.indexOf(t);return r===-1?n?e.at(-1):e[0]:e[(r+(n?-1:1)+e.length)%e.length]}export{e as t};
